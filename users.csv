@@ -1,0 +1,4 @@
+ID,Name,Email,Address,Fine,BooksBorrowed
+LIB0001,Alice Smith,alice@example.com,123 Library Lane,0.0,1984|2025-07-15;The Hobbit|2025-07-18
+LIB0002,Bob Jones,bob@example.com,456 Reading Road,2.0,To Kill a Mockingbird|2025-07-10
+LIB0003,A,a@gmail.com,bcd road,0.0,
